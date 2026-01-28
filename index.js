@@ -1,3 +1,5 @@
 console.log("hello world")
 console.log("login started")
 console.log("login ended")
+console.log("signup started")
+console.log("signup ended")
